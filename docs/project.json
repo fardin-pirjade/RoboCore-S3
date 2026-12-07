@@ -1,0 +1,105 @@
+{
+  "name": "RoboCore S3",
+  "tagline": "4-layer ESP32-S3 robot controller with protected multi-rail power, motor, servo and sensor I/O",
+  "category": "Robotics",
+  "status": "Design Complete",
+  "date": "Apr 2026",
+  "rev": "REV 1.0",
+  "stats": [
+    [
+      "4-layer",
+      "PCB"
+    ],
+    [
+      "4",
+      "regulated power rails"
+    ],
+    [
+      "12 V",
+      "protected input"
+    ]
+  ],
+  "tech": [
+    "ESP32-S3 N16R8",
+    "KiCad",
+    "MP1584",
+    "IRF4905",
+    "INA219",
+    "MPU6050",
+    "WS2812B",
+    "XT30"
+  ],
+  "chip": {
+    "mcu": "ESP32-S3",
+    "inputs": [],
+    "outputs": []
+  },
+  "architecture": {
+    "note": "Sense, control and actuate on one board",
+    "sense": [
+      [
+        "MPU6050",
+        "motion"
+      ],
+      [
+        "2× INA219",
+        "current"
+      ],
+      [
+        "2× encoder ports",
+        ""
+      ],
+      [
+        "Battery voltage",
+        "divider"
+      ],
+      [
+        "2× buttons · analog",
+        ""
+      ]
+    ],
+    "process": [
+      [
+        "ESP32-S3 N16R8",
+        "dev board"
+      ],
+      [
+        "Wi-Fi · BLE",
+        "wireless"
+      ],
+      [
+        "4× I²C · 2× UART",
+        "expansion"
+      ]
+    ],
+    "output": [
+      [
+        "Motor driver header",
+        "DC motors"
+      ],
+      [
+        "4× servo ports",
+        "polyfused"
+      ],
+      [
+        "2× WS2812B",
+        "RGB LEDs"
+      ],
+      [
+        "OLED · buzzer",
+        ""
+      ]
+    ],
+    "bars": [
+      [
+        "Power",
+        "12 V LiPo (XT30) → fuse → reverse-polarity FET → TVS → 12 V / 6.5 V / 5 V / 3.3 V"
+      ],
+      [
+        "Comms",
+        "I²C (4 ports, 1 bus) · UART ×2 · Wi-Fi · BLE"
+      ]
+    ]
+  },
+  "placeholders": {}
+}

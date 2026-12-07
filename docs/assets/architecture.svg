@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 422" width="1200" height="422" role="img" aria-label="System architecture: Sense → Process → Output">
+<style>.s{font-family:-apple-system, "Segoe UI", Helvetica, Arial, sans-serif} .m{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace}.pk{opacity:0;fill:#ffd8a8;animation:pk 6s linear infinite}@keyframes pk{0%{opacity:1;transform:translateX(0)}8.3%{opacity:1;transform:translateX(41px)}9%,100%{opacity:0;transform:translateX(41px)}}.bg{animation:bg 6s linear infinite}@keyframes bg{0%,15%{fill:#3a6aa5}20%,100%{fill:#1f3a5f}}@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
+<rect x="1" y="1" width="1198" height="420" rx="12" fill="#141c2b" stroke="#2e3d58" stroke-width="2"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#f0883e"/></marker></defs>
+<text x="30" y="40" class="s" font-size="15" font-weight="700" fill="#7cc4ff" letter-spacing="1">SYSTEM ARCHITECTURE</text>
+<text x="1170" y="40" text-anchor="end" class="s" font-size="13" fill="#9aa7b8">Sense, control and actuate on one board</text>
+<rect x="30" y="62" width="350" height="226" rx="8" fill="#1b2538" stroke="#2e3d58" stroke-width="1.5"/>
+<path class="bg" style="animation-delay:0.0s" d="M30 70 a8 8 0 0 1 8 -8 H372 a8 8 0 0 1 8 8 V98 H30Z" fill="#1f3a5f"/>
+<text x="205.0" y="86" text-anchor="middle" class="s" font-size="15" font-weight="700" fill="#fff" letter-spacing="1">SENSE</text>
+<rect x="48" y="115" width="6" height="6" fill="#f0883e"/>
+<text x="64" y="123" class="s" font-size="15" fill="#e6edf3">MPU6050<tspan fill="#9aa7b8" font-size="13">  motion</tspan></text>
+<rect x="48" y="149" width="6" height="6" fill="#f0883e"/>
+<text x="64" y="157" class="s" font-size="15" fill="#e6edf3">2× INA219<tspan fill="#9aa7b8" font-size="13">  current</tspan></text>
+<rect x="48" y="183" width="6" height="6" fill="#f0883e"/>
+<text x="64" y="191" class="s" font-size="15" fill="#e6edf3">2× encoder ports<tspan fill="#9aa7b8" font-size="13"></tspan></text>
+<rect x="48" y="217" width="6" height="6" fill="#f0883e"/>
+<text x="64" y="225" class="s" font-size="15" fill="#e6edf3">Battery voltage<tspan fill="#9aa7b8" font-size="13">  divider</tspan></text>
+<rect x="48" y="251" width="6" height="6" fill="#f0883e"/>
+<text x="64" y="259" class="s" font-size="15" fill="#e6edf3">2× buttons · analog<tspan fill="#9aa7b8" font-size="13"></tspan></text>
+<rect x="425" y="62" width="350" height="226" rx="8" fill="#1b2538" stroke="#2e3d58" stroke-width="1.5"/>
+<path class="bg" style="animation-delay:1.9s" d="M425 70 a8 8 0 0 1 8 -8 H767 a8 8 0 0 1 8 8 V98 H425Z" fill="#1f3a5f"/>
+<text x="600.0" y="86" text-anchor="middle" class="s" font-size="15" font-weight="700" fill="#fff" letter-spacing="1">PROCESS</text>
+<rect x="443" y="115" width="6" height="6" fill="#f0883e"/>
+<text x="459" y="123" class="s" font-size="15" fill="#e6edf3">ESP32-S3 N16R8<tspan fill="#9aa7b8" font-size="13">  dev board</tspan></text>
+<rect x="443" y="149" width="6" height="6" fill="#f0883e"/>
+<text x="459" y="157" class="s" font-size="15" fill="#e6edf3">Wi-Fi · BLE<tspan fill="#9aa7b8" font-size="13">  wireless</tspan></text>
+<rect x="443" y="183" width="6" height="6" fill="#f0883e"/>
+<text x="459" y="191" class="s" font-size="15" fill="#e6edf3">4× I²C · 2× UART<tspan fill="#9aa7b8" font-size="13">  expansion</tspan></text>
+<rect x="820" y="62" width="350" height="226" rx="8" fill="#1b2538" stroke="#2e3d58" stroke-width="1.5"/>
+<path class="bg" style="animation-delay:3.4s" d="M820 70 a8 8 0 0 1 8 -8 H1162 a8 8 0 0 1 8 8 V98 H820Z" fill="#1f3a5f"/>
+<text x="995.0" y="86" text-anchor="middle" class="s" font-size="15" font-weight="700" fill="#fff" letter-spacing="1">OUTPUT</text>
+<rect x="838" y="115" width="6" height="6" fill="#f0883e"/>
+<text x="854" y="123" class="s" font-size="15" fill="#e6edf3">Motor driver header<tspan fill="#9aa7b8" font-size="13">  DC motors</tspan></text>
+<rect x="838" y="149" width="6" height="6" fill="#f0883e"/>
+<text x="854" y="157" class="s" font-size="15" fill="#e6edf3">4× servo ports<tspan fill="#9aa7b8" font-size="13">  polyfused</tspan></text>
+<rect x="838" y="183" width="6" height="6" fill="#f0883e"/>
+<text x="854" y="191" class="s" font-size="15" fill="#e6edf3">2× WS2812B<tspan fill="#9aa7b8" font-size="13">  RGB LEDs</tspan></text>
+<rect x="838" y="217" width="6" height="6" fill="#f0883e"/>
+<text x="854" y="225" class="s" font-size="15" fill="#e6edf3">OLED · buzzer<tspan fill="#9aa7b8" font-size="13"></tspan></text>
+<line x1="380" y1="175.0" x2="423" y2="175.0" stroke="#f0883e" stroke-width="2.5" marker-end="url(#ar)"/>
+<circle class="pk" style="animation-delay:1.4s" cx="380" cy="175.0" r="4.5"/>
+<line x1="775" y1="175.0" x2="818" y2="175.0" stroke="#f0883e" stroke-width="2.5" marker-end="url(#ar)"/>
+<circle class="pk" style="animation-delay:2.9s" cx="775" cy="175.0" r="4.5"/>
+<rect x="30" y="310" width="1140" height="40" rx="6" fill="#2a2219" stroke="#2e3d58" stroke-width="1.5"/>
+<text x="48" y="336" class="s" font-size="13" font-weight="700" fill="#7cc4ff" letter-spacing="1">POWER</text>
+<text x="170" y="336" class="m" font-size="14" fill="#e6edf3">12 V LiPo (XT30) → fuse → reverse-polarity FET → TVS → 12 V / 6.5 V / 5 V / 3.3 V</text>
+<rect x="30" y="362" width="1140" height="40" rx="6" fill="#1b2538" stroke="#2e3d58" stroke-width="1.5"/>
+<text x="48" y="388" class="s" font-size="13" font-weight="700" fill="#7cc4ff" letter-spacing="1">COMMS</text>
+<text x="170" y="388" class="m" font-size="14" fill="#e6edf3">I²C (4 ports, 1 bus) · UART ×2 · Wi-Fi · BLE</text>
+</svg>
